@@ -2,4 +2,4 @@
 
 SimpleGeo API - http://iodocs.simplegeo.com - fantastic APIs to make location-aware apps.
 
-GeoClique API = http://www.geoclique.me/apidocs/geoclique - a great API for location based social media.
+GeoClique API - http://www.geoclique.me/apidocs/geoclique - a great API for location based social media.
