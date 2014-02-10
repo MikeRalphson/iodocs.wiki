@@ -6,7 +6,7 @@
 
 Mashery IODocs requires two main things - redis and node
 
-Fortunately Aleksandr provided the latest builds of these in opkg installers on via the Intel Galileo community. To install the packages you must download and extract them from the zip files, then scp them onto your Galileo.
+Fortunately Alex provided the latest builds of these in opkg installers on via the Intel Galileo community. To install the packages you must download and extract them from the zip files, then scp them onto your Galileo.
 
 After this use the command 
 
