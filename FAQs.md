@@ -6,6 +6,7 @@ FAQs - Both Anticipated and Actual
 
 * See [this gist in Python](https://gist.github.com/hskrasek/7469f2c5d0650fc58bd1)
 * And [converted to Javascript](https://gist.github.com/MikeRalphson/94c973c17f1d21720c86fb74a5186e8e)
+* [Old version of README.md](https://github.com/MikeRalphson/iodocs/blob/oldschema/README.md) containing spec. description
 
 * See also [for WADL conversion](https://github.com/jeremiak/wadl-to-iodocs/blob/master/wadl_to_iodocs.py)
 
