@@ -1,3 +1,5 @@
+The [Intel Galileo](https://www.arduino.cc/en/ArduinoCertified/IntelGalileo) was a microcontroller board based on the Intel® Quark SoC X1000 Application Processor, a 32-bit Intel Pentium-class system on a chip. This page is left here for reference.
+
 - Make sure the date is set correctly on your system otherwise the https requests will get errors as the date will be off and certificates will not validate correctly.
 
 - A coin style battery can be attached so this step will not be necessary as the battery will provide enough power to the clock on the board.
