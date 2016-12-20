@@ -19,7 +19,7 @@ FAQs - Both Anticipated and Actual
 
 * jQuery - any jQuery v1.x.x should work without issue
 * jQueryUi - create a custom build containing core, widgets, mouse, button, **tabs**, slider, datepicker, effects (core), effect: slide
-* style.css now contains a few changes. It should probably be compiled from style.scss with something like [node-sass](https://github.com/sass/node-sass), but it depends on the now-deprecated [compass](https://github.com/Compass/compass). So work is ongoing to replace that dependency
+* style.css should be compiled from style.scss with [node-sass](https://github.com/sass/node-sass). The dependency on the now-deprecated [compass](https://github.com/Compass/compass) has been removed.
 * Alpaca forms - you're on your own at the moment
 
 ### Configuration
